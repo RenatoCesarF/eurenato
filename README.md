@@ -1,10 +1,7 @@
 # eurenato
 
 ## Tasks
-- [ ] Avançar na tela de detalhes do projeto, dicionando links como stickers 
-  - https://codepen.io/5t3ph/pen/mdVZYpr
-  - Youtube, Spotfy, tiktok, apple podcasts, website externo, steam, itch.io, discord, linkedin
- [ ] Colocar imagens nos blogs
+- [ ] Colocar imagens nos blogs
 - [ ] Ajustar apoia-se
 - [ ] Feed RSS
 ---

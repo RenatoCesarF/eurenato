@@ -4,6 +4,8 @@ description: "Quero dar um passo adiante na minha vida como artista, produtor e 
 date: '29/10/2026' 
 tags: [projeto, filosofia]
 ---
+
+![teste](media/teste.png)
 Aqui começa uma nova fase na minha vida, uma fase que venho a muito evitando, mas que também venho a mundo desejando. Aqui tomo uma decisão, que venho a muito precisando tomar. Aqui inicia-se algo que eu não apenas gosto, mas preciso. Minha paixão pela criação, meus projetos ecléticos, minha solidificação política. Aqui tudo se junta, em um só site, no meu cantinho, onde pretendo dar os próximos passos na minha vida política, artística e pessoal.
 
 Durante minha vida eu nunca entendi direito qual era o lance. Sobre o que é tudo isso. E daí surgiram crises existências sobre a origem da matéria e a infinitude do universo, e assim como ele, um vazio enorme. Acreditava que eventualmente algo ia fazer sentido, talvez eu só era novo de mais pra entender, talvez quando eu virasse "adulto" as coisas fariam sentido. Mas de certa forma nunca fizeram. A não ser uma coisa, uma coisa que sempre me prendia, me dava razão. O clássico Tesão pela Vida. 

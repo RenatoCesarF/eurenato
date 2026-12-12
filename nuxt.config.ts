@@ -9,8 +9,9 @@ export default defineNuxtConfig({
     viewTransition: true,
   },
   modules: [
+    'nuxt-content-assets',
     '@nuxt/content',
-    '@nuxt/image'
+    '@nuxt/image',
   ],
   devtools: { enabled: true },
   compatibilityDate: '2024-04-03',
