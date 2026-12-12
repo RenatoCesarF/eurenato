@@ -3,6 +3,7 @@
 import { computed } from 'vue'
 import { projects } from '~/data/projects'
 import Photocard from '~/components/smaller/Photocard.vue'
+import StickerImg from '~/components/smaller/StickerImg.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -73,12 +74,13 @@ function closeProject() {
 
         <!-- Folha de apresentação -->
         <article class="project-paper">
-        <button
-          type="button"
-          class="close-button"
-          aria-label="Fechar"
-          @click="closeProject">
-            ×
+          <button
+            type="button"
+            class="close-button"
+            aria-label="Fechar"
+            @click="closeProject"
+          >
+              ×
           </button>
 
           <h1 :id="`project-title-${project.id}`">
@@ -87,15 +89,17 @@ function closeProject() {
 
           <p>{{ project.description }}</p>
 
-          <a
-            v-if="project.link !== '#'"
-            :href="project.link"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-external-link"
-          >
-            Conhecer projeto →
-          </a>
+          <div class="stickers">
+            <span
+              v-for="link in project.links"
+              :key="link"
+            >
+              <StickerImg 
+                :type=link.type 
+                :url=link.url
+              />
+            </span>
+          </div>
 
           <footer>
           </footer>
@@ -210,6 +214,9 @@ function closeProject() {
 
 /* Folha */
 .project-paper {
+  display: flex;
+  flex-direction: column;
+
   position: relative;
 
   width: 100%;
@@ -243,8 +250,10 @@ function closeProject() {
 
 .project-paper p {
   font-family: Georgia, serif;
-  font-size: 16px;
+  font-size: clamp(0.8rem, calc(0.7rem + 1vw), 1.3rem);
   line-height: 1.8;
+  padding-bottom: 3rem;
+  white-space: pre-line;
 }
 
 .close-button {
@@ -261,6 +270,14 @@ function closeProject() {
   display: inline-block;
   margin-top: 20px;
   color: inherit;
+}
+
+.stickers {
+  display: flex;
+  gap: 5rem;
+  row-gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: auto;
 }
 
 /* Responsividade */
@@ -290,6 +307,10 @@ function closeProject() {
     justify-self: center;
     max-width: 75vw;
     padding: 35px 25px;
+  }
+
+  .stickers {
+    gap: 6rem;
   }
 }
 </style>

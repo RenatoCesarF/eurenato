@@ -403,7 +403,7 @@
 
 .content .footer .tags{
   display: flex;
-  gap: 1vw;
+  gap: 0.3rem;
 }
 
 @media (max-width: 600px) {

@@ -37,6 +37,8 @@
 
     --rot: 0deg;
     transform: rotate(var(--rot));
+
+    filter: drop-shadow(0 30px 20px rgb(0 0 0 / 80%));
   }
 
   .letter:hover {

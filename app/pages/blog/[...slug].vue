@@ -34,7 +34,7 @@
           @click="darkModeEnable = !darkModeEnable"
           :aria-presset="!darkModeEnable"
         >
-          DarkMode
+          Modo Norturno
         </button>
 
       </div>
@@ -265,6 +265,7 @@
 
   hyphens: auto;
   padding: 0 clamp(0rem, 3vw, 3rem);
+  margin-bottom: 1rem;
 }
 
 .post-description.dark-mode {
