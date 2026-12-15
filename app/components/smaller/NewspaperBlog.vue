@@ -378,7 +378,9 @@
   line-height: 0.95;
   letter-spacing: -0.045em;
   text-align: center;
+  font-weight: bold;
 
+  font-family: initial;
   border-bottom: 4px double #292620;
 }
 

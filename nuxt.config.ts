@@ -13,6 +13,11 @@ export default defineNuxtConfig({
     '@nuxt/content',
     '@nuxt/image',
   ],
+  nitro: {
+    prerender: {
+      routes: ['/rss.xml'],
+    },
+  },
   devtools: { enabled: true },
   compatibilityDate: '2024-04-03',
   css: ['~/assets/global.css', '~/assets/view-transition.css'],

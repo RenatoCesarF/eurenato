@@ -230,7 +230,6 @@
 }
 
 .post-title {
-  font-family: jornal-body, serif;
   padding: 1rem clamp(0rem, 1.5vw, 2rem)
     clamp(1rem, 3vw, 2rem);
   margin: 0 0 clamp(0.5rem, 1.5vw, 1rem);

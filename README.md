@@ -5,7 +5,6 @@
 - [ ] Ajustar apoia-se
 - [ ] Feed RSS
 ---
-- [ ] Bug de não achar a fonte droid
 - [ ] Fonte escrita a mão
 
 ---
