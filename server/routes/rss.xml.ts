@@ -4,8 +4,13 @@ import type { MinimarkTree } from 'minimark'
 import { stringify } from 'minimark/stringify'
 
 export default defineEventHandler(async (event) => {
-  const posts = await queryCollection(event, 'blog').all()
+  const posts = await queryCollection(event, 'blog').order('date', 'ASC').all()
+
   const baseUrl = 'https://eurenato.com';
+  const author = {
+    name: "Renato Cesar",
+    email: "re.fbarcellos@hotmail.com",
+  }
 
   const feed = new Feed({
     title: "EuRenato",
@@ -13,17 +18,14 @@ export default defineEventHandler(async (event) => {
     id: baseUrl,
     link: baseUrl,
     language: "pt",
-    image: "https://eurenato.com/assets/projects/eu-renato.png",
-    favicon: "https://eurenato.com/favicon.ico",
+    image: `${baseUrl}/assets/projects/eu-renato.png`,
+    favicon: `${baseUrl}favicon.ico`,
     copyright: "All rights reserved 2026, Renato Cesar",
     generator: "https://github.com/jpmonette/feed",
     feedLinks: {
       rss: `${baseUrl}/rss.xml`,
     },
-    author: {
-      name: "Renato Cesar",
-      email: "re.fbarcellos@hotmail.com",
-    },
+    author: author,
   });
 
   for (const post of posts) {
@@ -39,12 +41,7 @@ export default defineEventHandler(async (event) => {
       link: `${baseUrl}${post.path}`,
       description: post.description,
       content: content,
-      author: [
-        {
-          name: "Renato Cesar",
-          email: "re.fbarcellos@hotmail.com",
-        },
-      ],
+      author: [author],
       date: date,
     });
 

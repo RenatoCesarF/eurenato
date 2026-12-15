@@ -5,7 +5,7 @@ import ArrowSquare from '~/components/smaller/ArrowSquare'
 
 const carousel = ref(null)
 
-const posts = await queryCollection('blog').all()
+const posts = await queryCollection('blog').order('date', 'ASC').all()
 
 function scrollCarousel(direction) {
   if (!carousel.value) return

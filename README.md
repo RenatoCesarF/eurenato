@@ -1,10 +1,6 @@
 # eurenato
 
 ## Tasks
-- [ ] Colocar imagens nos blogs
-- [ ] Ajustar apoia-se
-- [ ] Feed RSS
----
 - [ ] Fonte escrita a mão
 
 ---

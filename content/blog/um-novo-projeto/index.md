@@ -1,7 +1,7 @@
 ---
 title: Um novo projeto
 description: "Quero dar um passo adiante na minha vida como artista, produtor e pessoa política. Aqui explico de onde surgiu e os porquês da criação desse site."
-date: '29/10/2026' 
+date: '29/09/2026' 
 tags: [projeto, filosofia]
 ---
 
