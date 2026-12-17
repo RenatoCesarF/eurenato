@@ -1,9 +1,5 @@
 # eurenato
 
-## Tasks
-- [ ] Fonte escrita a mão
-
----
 ## Ajustes
 - [ ] garantir que scroll de projetos lateral se mantenha após voltar de um detalhe de projeto 
 - [ ] Adicioner noodles no background do blog e de projetos

@@ -5,6 +5,11 @@
 }
 
 @font-face {
+  font-family: 'arti';
+  src: url('/assets/fonts/arti.ttf')
+}
+
+@font-face {
   font-family: 'punk2';
   src: url('/assets/fonts/punk2.ttf');
 }

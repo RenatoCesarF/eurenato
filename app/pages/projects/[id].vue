@@ -243,7 +243,7 @@ function closeProject() {
 .project-paper h1 {
   margin: 10px 0 20px;
 
-  font-family: Georgia, serif;
+  font-family: arti, serif;
   font-size: clamp(28px, 8vw, 40px);
   font-weight: normal;
 }
