@@ -38,7 +38,7 @@
 .header-menu {
   position: relative;
   width: 100%;
-  min-height: 50px;
+  min-height: 5rem;
 
   display: flex;
   align-items: center;
@@ -68,7 +68,7 @@
   padding: 10px 34px;
   color: white;
   font-family: punk4;
-  font-size: clamp(2rem, 4vw, 4rem);
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
   line-height: 1;
   letter-spacing: 2px;
   cursor: pointer;
@@ -124,7 +124,7 @@
 
   .tag {
     padding: 8px 18px;
-    font-size: clamp(1.4rem, 7vw, 2.4rem);
+    font-size: clamp(1.5rem, 7vw, 2.6rem);
   }
 }
 
