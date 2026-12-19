@@ -1,7 +1,6 @@
 
 <script setup>
 import { computed } from 'vue'
-import { projects } from '~/data/projects'
 import Photocard from '~/components/smaller/Photocard.vue'
 import StickerImg from '~/components/smaller/StickerImg.vue'
 
@@ -14,13 +13,11 @@ definePageMeta({
   viewTransition: true,
 })
 
-const project = computed(() => {
-  return projects.find(
-    item => item.id === Number(route.params.id)
-  )
-})
+const project = await queryCollection('projects')
+  .path(`/projects/${route.params.id}`)
+  .first()
 
-if (!project.value) {
+if (project === undefined || project === null) {
   throw createError({
     statusCode: 404,
     statusMessage: 'Projeto não encontrado',

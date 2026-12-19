@@ -1,5 +1,8 @@
 # eurenato
 
+## Tarefas
+- [ ] Transformar projetos em resources e usar o body como um sistema de atualizações
+
 ## Ajustes
 - [ ] garantir que scroll de projetos lateral se mantenha após voltar de um detalhe de projeto 
 - [ ] Adicioner noodles no background do blog e de projetos

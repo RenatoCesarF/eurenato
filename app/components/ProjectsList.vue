@@ -1,10 +1,11 @@
 <script setup>
 import { ref } from 'vue'
-import { projects } from '~/data/projects'
 import Photocard from './smaller/Photocard.vue'
 import ArrowSquare from '~/components/smaller/ArrowSquare'
 
 const carousel = ref(null)
+
+const projects = await queryCollection('projects').order('date', 'ASC').all()
 
 function scrollCarousel(direction) {
   if (!carousel.value) return
@@ -36,7 +37,7 @@ function scrollCarousel(direction) {
         :key="project.id"
       >
         <NuxtLink
-          :to="`/projects/${project.id}`"
+          :to="project.path"
           class="project-link"
         >
           <div
@@ -46,7 +47,7 @@ function scrollCarousel(direction) {
             }"
           >
             <Photocard
-              :title="project.title"
+              :title="project.path"
               :image="project.image"
               :rotation="project.rotation"
               :offset="project.offset"
