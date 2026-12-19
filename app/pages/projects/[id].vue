@@ -13,11 +13,13 @@ definePageMeta({
   viewTransition: true,
 })
 
-const project = await queryCollection('projects')
-  .path(`/projects/${route.params.id}`)
-  .first()
+const { data: project } = await useAsyncData(`project-${route.params.id}`, () => {
+  return queryCollection('projects')
+    .path(`/projects/${route.params.id}`)
+    .first()
+})
 
-if (project === undefined || project === null) {
+if (!project.value) {
   throw createError({
     statusCode: 404,
     statusMessage: 'Projeto não encontrado',
@@ -46,7 +48,7 @@ function closeProject() {
         role="dialog"
         aria-modal="true"
         @click.self="closeProject"
-        :aria-labelledby="`project-title-${project.id}`"
+        :aria-labelledby="`project-title-${project.pid}`"
       >
 
         <!-- Polaroid -->
@@ -54,7 +56,7 @@ function closeProject() {
           <div
             class="shared-photocard shared-photocard--detail"
             :style="{
-              viewTransitionName: `item-image-${project.id}`
+              viewTransitionName: `item-image-${project.pid}`
             }"
           >
             <div class="detail-photocard-visual">

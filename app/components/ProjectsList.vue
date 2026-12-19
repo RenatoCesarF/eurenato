@@ -5,7 +5,7 @@ import ArrowSquare from '~/components/smaller/ArrowSquare'
 
 const carousel = ref(null)
 
-const projects = await queryCollection('projects').order('date', 'ASC').all()
+const projects = await queryCollection('projects').order('pid', 'ASC').all()
 
 function scrollCarousel(direction) {
   if (!carousel.value) return
@@ -43,15 +43,15 @@ function scrollCarousel(direction) {
           <div
             class="shared-photocard"
             :style="{
-              viewTransitionName: `item-image-${project.id}`
+              viewTransitionName: `item-image-${project.pid}`
             }"
           >
             <Photocard
-              :title="project.path"
+              :title="project.title"
               :image="project.image"
               :rotation="project.rotation"
               :offset="project.offset"
-              :id="project.id"
+              :id="project.pid"
             />
           </div>
         </NuxtLink>

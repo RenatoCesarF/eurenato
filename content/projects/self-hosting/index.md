@@ -1,8 +1,8 @@
 ---
+pid: 6
 title: Self-hosting
 description: "Comecei a estudar e praticar self hosting pra buscar uma independência dos serviços e assinaturas do mundo digital governado pelas big techs. Compartilho o processo como uma forma de documentação e incentivo pra outras pessoas fazerem o mesmo. Eventualmente quero transformar isso em algo maior, mas atualmente é um projeto pequeno."
 image: '/assets/projects/self-hosting.jpg'
-date: "6"
 rotation: -1.2
 offset: 12
 links: [

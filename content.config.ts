@@ -46,7 +46,7 @@ export default defineContentConfig({
         image: z.string(),
         rotation: z.number(),
         offset: z.number(),
-        date: z.string(),
+        pid: z.number(),
         links: z.array(z.object({
           type: z.string(),
           link: z.string()
