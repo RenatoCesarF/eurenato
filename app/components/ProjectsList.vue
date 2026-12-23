@@ -49,8 +49,6 @@ function scrollCarousel(direction) {
             <Photocard
               :title="project.title"
               :image="project.image"
-              :rotation="project.rotation"
-              :offset="project.offset"
               :id="project.pid"
             />
           </div>

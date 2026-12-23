@@ -1,13 +1,15 @@
 <script setup>
   const props = defineProps(['id', 'title', 'image', 'rotation', 'offset']);
+  const rotation = Math.floor(Math.random() * (5 - (-5))+ -5)
+  const offset = Math.floor(Math.random() * (10 - (-10))+ -10)
 </script>
 
 <template>
   <div
     class="card"
     :style="{
-      '--rotation': `${props.rotation}deg`,
-      '--offset': `${props.offset}px`,
+      '--rotation': `${rotation}deg`,
+      '--offset': `${offset}px`,
     }"
   >
     <div class="visual">

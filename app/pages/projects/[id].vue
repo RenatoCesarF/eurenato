@@ -64,8 +64,6 @@ function closeProject() {
               <Photocard
                 :title="project.title"
                 :image="project.image"
-                :rotation="project.rotation"
-                :offset="project.offset"
                 :id="project.id"
               />
             </div>
@@ -175,7 +173,7 @@ function closeProject() {
   overflow-wrap: break-word;
 }
 
-.logs-section .content :deep(h3) {
+.logs-section .content :deep(h2) {
   font-family: jornal-body, serif;
   font-size: 1.8rem;
   font-weight: normal;
@@ -186,7 +184,7 @@ function closeProject() {
   border-bottom: 1px solid #bcb19b;
 }
 
-.logs-section .content :deep(h3:first-child) {
+.logs-section .content :deep(h2:first-child) {
   margin-top: 0;
 }
 
