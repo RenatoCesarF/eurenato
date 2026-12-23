@@ -60,6 +60,7 @@
           </div>
           <p class="post-date">{{ page.date }}</p>
         </div>
+
         <ContentRenderer
           v-if="page"
           :value="page"

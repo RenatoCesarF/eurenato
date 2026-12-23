@@ -1,7 +1,9 @@
 # eurenato
 
 ## Tarefas
-- [ ] Transformar projetos em resources e usar o body como um sistema de atualizações
+- [x] Transformar projetos em resources e usar o body como um sistema de atualizações
+- [ ] Escrever histórico de todos os projetos, pelo menos um pouco
+- [ ] Mostrar as imagens ao lado do texto de histótico, na mesma linha/row
 
 ## Ajustes
 - [ ] garantir que scroll de projetos lateral se mantenha após voltar de um detalhe de projeto 

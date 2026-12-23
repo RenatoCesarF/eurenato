@@ -42,7 +42,8 @@ function closeProject() {
 </script>
 
 <template>
-  <main class="project-detail" @click.self="closeProject">
+  <main class="project-detail">
+    <div class="project-hero" @click.self="closeProject">
       <section
         class="detail-content"
         role="dialog"
@@ -72,52 +73,137 @@ function closeProject() {
         </div>
 
         <!-- Folha de apresentação -->
-        <article class="project-paper">
-          <button
-            type="button"
-            class="close-button"
-            aria-label="Fechar"
-            @click="closeProject"
-          >
-              ×
-          </button>
-
-          <h1 :id="`project-title-${project.id}`">
-            {{ project.title }}
-          </h1>
-
-          <p>{{ project.description }}</p>
-
-          <div class="stickers">
-            <span
-              v-for="link in project.links"
-              :key="link"
+          <article class="project-paper">
+            <button
+              type="button"
+              class="close-button"
+              aria-label="Fechar"
+              @click="closeProject"
             >
-              <StickerImg 
-                :type=link.type 
-                :url=link.url
-              />
-            </span>
-          </div>
+                ×
+            </button>
 
-          <footer>
-          </footer>
+            <h1 :id="`project-title-${project.id}`">
+              {{ project.title }}
+            </h1>
 
-        </article>
+            <p>{{ project.description }}</p>
 
+            <div class="stickers">
+              <span
+                v-for="link in project.links"
+                :key="link"
+              >
+                <StickerImg 
+                  :type=link.type 
+                  :url=link.url
+                />
+              </span>
+            </div>
+
+            <footer>
+            </footer>
+
+          </article>
+        </section>
+      </div>
+
+      <section v-if="project?.body?.value?.length" class="logs-section">
+        <div class="log-header">
+          <h2>Histórico </h2>
+          <hr/>
+        </div>
+
+        <ContentRenderer
+          :value="project"
+          class="content"
+        />
       </section>
-
   </main>
+
 </template>
 
 <style scoped>
+
+.log-header{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  padding-bottom: 2rem;
+}
+
+.log-header hr {
+  width: 100%;
+  height: 0;
+  border: none;
+  border-top: 1.5px solid #29251f;
+}
+
+.log-header > h2 {
+  margin: 0;
+
+  font-family: jornal-body, serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: bolder;
+  line-height: 1;
+
+}
+
+.logs-section {
+  position: relative;
+  z-index: 10;
+
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: start;
+
+  gap: clamp(2rem, 5vw, 5rem);
+  margin: 0 clamp(1rem, 5vw, 4rem) 2rem;
+  padding: clamp(1.5rem, 4vw, 4rem);
+
+  min-height: 400px;
+
+  background-color: #f4ecd8;
+  color: #29251f;
+}
+.logs-section .content {
+  min-width: 0;
+
+  font-family: jornal-body, serif;
+  font-size: clamp(1rem, 0.7rem + 1vw, 1.6rem);
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+.logs-section .content :deep(h3) {
+  font-family: jornal-body, serif;
+  font-size: 1.8rem;
+  font-weight: normal;
+
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.5rem;
+
+  border-bottom: 1px solid #bcb19b;
+}
+
+.logs-section .content :deep(h3:first-child) {
+  margin-top: 0;
+}
+
+.project-hero {
+  display: grid;
+  place-items: center;
+
+  width: 100%;
+  min-height: 100dvh;
+}
 
 .project-detail {
   position: relative;
   isolation: isolate;
 
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
 
   width: 100%;
   min-height: 100dvh;
@@ -281,10 +367,20 @@ function closeProject() {
 
 /* Responsividade */
 @media (max-width: 750px) {
-  .project-detail {
-    padding-bottom: 5vh;
+  .project-hero {
     place-items: start center;
-    max-width: 100vw;
+    padding-bottom: 5vh;
+  }
+
+  .logs-section {
+    grid-template-columns: 1fr;
+    margin: 0;
+    padding: 2rem 1.5rem;
+    min-height: auto;
+  }
+
+  .logs-section > h2 {
+    font-size: 3rem;
   }
 
   .detail-content {
