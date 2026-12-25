@@ -24,14 +24,13 @@
   flex: 1.2; /* Lado da mídia menor, mas com espaço suficiente */
   display: flex;
   flex-direction: column;
-  gap: 1rem; /* Espaçamento entre as imagens/vídeos na coluna */
+  gap: 10rem; /* Espaçamento entre as imagens/vídeos na coluna */
 }
 
 /* Garante que as imagens ocupem toda a largura da coluna menor */
 .split-media :deep(img) {
   width: 100%;
   height: auto;
-  border-radius: 8px;
   object-fit: cover;
 }
 

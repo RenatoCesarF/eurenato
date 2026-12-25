@@ -36,7 +36,7 @@ const domain = new URL(props.url).hostname
 .website-inline-card {
   display: flex;
   align-items: center;
-  width: 50%;
+  max-width: 30rem;
   padding: 1rem 1.25rem;
   background: #ffffff;
   border: 1px solid #e2e8f0;

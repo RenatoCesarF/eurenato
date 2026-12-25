@@ -27,7 +27,6 @@ defineProps({
 <style scoped>
 .prose-gif-container {
   position: relative;
-  margin: 2rem 0;
   width: 100%;
   display: flex;
   flex-direction: column;

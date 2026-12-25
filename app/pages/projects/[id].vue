@@ -143,7 +143,7 @@ function closeProject() {
 
   font-family: jornal-body, serif;
   font-size: clamp(2rem, 5vw, 4rem);
-  font-weight: bolder;
+  font-weight: bold;
   line-height: 1;
 
 }
@@ -164,6 +164,7 @@ function closeProject() {
   background-color: #f4ecd8;
   color: #29251f;
 }
+
 .logs-section .content {
   min-width: 0;
 
@@ -175,8 +176,9 @@ function closeProject() {
 
 .logs-section .content :deep(h2) {
   font-family: jornal-body, serif;
-  font-size: 1.8rem;
-  font-weight: normal;
+  font-size: 3rem;
+  font-weight: 900 !important;
+
 
   margin: 2rem 0 1rem;
   padding-bottom: 0.5rem;
@@ -184,8 +186,13 @@ function closeProject() {
   border-bottom: 1px solid #bcb19b;
 }
 
-.logs-section .content :deep(h2:first-child) {
-  margin-top: 0;
+.logs-section .content :deep(p) {
+  text-align: justify;
+  margin-bottom: 1.5rem; /* Isso cria a linha em branco visual */
+}
+
+.logs-section .content :deep(p:last-child) {
+  margin-bottom: 0; /* Remove a margem do último parágrafo para não quebrar o layout */
 }
 
 .project-hero {

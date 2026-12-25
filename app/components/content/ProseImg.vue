@@ -27,7 +27,7 @@ defineProps({
 <style scoped>
 .photocard {
   width: 18rem;
-  height: 18rem;
+  height: fit;
 }
 
 .my-custom-image-container {

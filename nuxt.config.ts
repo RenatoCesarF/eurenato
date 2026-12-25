@@ -18,13 +18,13 @@ export default defineNuxtConfig({
       routes: ['/rss.xml'],
     },
   },
-  content: {
-    build: {
-      transformers: [
-        '~~/transformers/website-metadata'
-      ]
-    }
-  },
+  // content: {
+  //   build: {
+  //     transformers: [
+  //       '~~/transformers/website-metadata'
+  //     ]
+  //   }
+  // },
   devtools: { enabled: true },
   compatibilityDate: '2024-04-03',
   css: ['~/assets/global.css', '~/assets/view-transition.css'],
